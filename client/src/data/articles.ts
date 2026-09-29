@@ -1,6 +1,6 @@
 import type { Article } from "./articles";
 
-// Gerado automaticamente em 21/09/2026 08:01
+// Gerado automaticamente em 29/09/2026 08:01
 // Curadoria diária de direito criminal — Dra. Carla Rodrigues
 
 export const articles: Article[] = [
@@ -9,12 +9,12 @@ export const articles: Article[] = [
     title: "Firmadas após 2ª guerra, bases do Direito Penal Internacional estão em xeque",
     slug: "firmadas-apos-2-guerra-bases-do-direito-penal-internacional-",
     excerpt: "Informação jurídica sobre firmadas após 2ª guerra, bases do direito penal internaciona... Conteúdo informativo pela Dra. Carla Rodrigues.",
-    publishedAt: "2026-09-21T08:01:22.000Z",
+    publishedAt: "2026-09-29T08:01:23.000Z",
     authorName: "Dra. Carla Rodrigues",
     categoryName: "Defesa Criminal",
     categorySlug: "defesa-criminal",
     categoryColor: "#2D5A5A",
-    tags: ["direito penal", "conjur", "direito criminal"],
+    tags: ["direito penal", "direito criminal", "conjur"],
     metaDescription: "Conteúdo informativo: Firmadas após 2ª guerra, bases do Direito Penal Internacional estão em xeque. Direito Criminal — Dra. Carla Rodrigues.",
     content: `## Firmadas após 2ª guerra, bases do Direito Penal Internacional estão em xeque
 
