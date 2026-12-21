@@ -58,3 +58,4 @@ Speak naturally and calmly, like a professional lawyer talking to the camera. Ke
 ## Histórico
 
 - **21/12/2026:** primeiro teste (Carla06, 28 s) feito no motor padrão (Avatar IV), sem instrução de movimento. A Carla achou que a boca não ficou boa. A partir de agora vale o padrão acima.
+- **21/12/2026:** segundo teste com o padrão acima (Avatar 6 + `motion_prompt` + legenda), mesmo roteiro. **Aprovado pela Carla.** Custo: US$ 2,70 por 28 s (cerca de US$ 5,80 por minuto).
