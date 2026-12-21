@@ -44,8 +44,11 @@ Leva de 5 a 15 minutos. O resultado traz `video_url` (link do MP4 legendado na H
 
 ## 5. Mandar para o Metricool, aguardando aprovação
 
-1. `getBrandSettings`: a marca é `7168496` e o fuso é `America/Fortaleza`. Veja quais redes estão conectadas.
-   Publique nas redes de vídeo que estiverem conectadas: Instagram (como **REEL**) e TikTok.
+1. `getBrandSettings`: a marca é `7168496` e o fuso é `America/Fortaleza`.
+   Envie sempre para **Instagram (como REEL) e TikTok**, mesmo que a lista de redes mostre só uma delas:
+   a Carla conectou o Instagram em 21/12/2026, mas essa lista pode demorar a atualizar.
+   Se o Metricool recusar o Instagram, envie só para o TikTok e avise a Carla para conferir a conexão do Instagram
+   em https://app.metricool.com/brands/connections?blogId=7168496
 2. Legenda do post: 2 ou 3 frases que resumam o vídeo, o aviso "Conteúdo informativo." e de 3 a 5 hashtags
    (#direitocriminal #advocaciacriminal #direitopenal, mais uma ou duas do tema).
 3. Data de publicação: **o dia seguinte, às 12:00** (horário de Fortaleza).
