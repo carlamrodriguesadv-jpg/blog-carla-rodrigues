@@ -18,8 +18,8 @@ Na prática:
 
 | Campo | Valor | Por quê |
 |---|---|---|
-| `avatar_id` | `6b52d71f81cf477383500823b40e5a1d` (Carla06, digital twin) | Avatar padrão |
-| `voice_id` | `166ffd749cba4c1082a8294f61a11679` (voz da Carla06) | Voz padrão |
+| `avatar_id` | revezamento entre os 5 visuais aprovados (lista em `VISUAIS.md`) | Para não ficar sempre o mesmo visual |
+| `voice_id` | `166ffd749cba4c1082a8294f61a11679` (voz da Carla06) | A mesma voz em todos os visuais |
 | `engine` | `{"type": "heygen-avatar-6", "motion_expressiveness": "less"}` | Motor mais novo, com melhor sincronia da boca e gestos contidos. O motor padrão (Avatar IV) **não aceita** a instrução de movimento: foi o que deixou a boca fraca no primeiro teste |
 | `motion_prompt` | texto abaixo | A instrução de naturalidade e sincronia |
 | `caption` | `{"file_format": "srt", "style": "default"}` | Legenda gravada no vídeo (usar o arquivo `captioned_video_url`) |
