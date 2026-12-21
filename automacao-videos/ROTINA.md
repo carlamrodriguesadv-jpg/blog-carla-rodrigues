@@ -45,14 +45,17 @@ Leva de 5 a 15 minutos. O resultado traz `video_url` (link do MP4 legendado na H
 ## 5. Mandar para o Metricool, aguardando aprovação
 
 1. `getBrandSettings`: a marca é `7168496` e o fuso é `America/Fortaleza`.
-   Envie sempre para **Instagram (como REEL) e TikTok**, mesmo que a lista de redes mostre só uma delas:
-   a Carla conectou o Instagram em 21/12/2026, mas essa lista pode demorar a atualizar.
-   Se o Metricool recusar o Instagram, envie só para o TikTok e avise a Carla para conferir a conexão do Instagram
+   Envie para as **4 redes escolhidas pela Carla** (todas conectadas em 21/12/2026), num único post:
+   - Instagram: `instagramData` com `type: "REEL"` e `isAiGenerated: true`
+   - TikTok: `tiktokData` com `isAigc: true` e `title` igual ao título do vídeo
+   - Facebook: `facebookData` com `type: "REEL"`
+   - LinkedIn: `linkedinData` com `type: "post"`
+   Se o Metricool recusar alguma rede, envie para as outras e avise a Carla qual falhou, para ela conferir a conexão
    em https://app.metricool.com/brands/connections?blogId=7168496
 2. Legenda do post: 2 ou 3 frases que resumam o vídeo, o aviso "Conteúdo informativo." e de 3 a 5 hashtags
    (#direitocriminal #advocaciacriminal #direitopenal, mais uma ou duas do tema).
 3. Data de publicação: **o dia seguinte, às 12:00** (horário de Fortaleza).
-4. Marque o vídeo como feito com IA: `instagramData.isAiGenerated: true` e `tiktokData.isAigc: true`.
+4. Marque o vídeo como feito com IA no Instagram e no TikTok (campos acima).
 5. Envie com `createScheduledPostForReview`, com revisora a própria Carla (o e-mail da conta) e `approvalSystem: "any"`.
    Se o plano do Metricool não permitir revisão, crie com `createScheduledPost` e `"draft": true` (rascunho:
    ela aprova publicando pelo Metricool). Nunca publique direto, sem rascunho ou revisão.
